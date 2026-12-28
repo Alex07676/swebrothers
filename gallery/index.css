@@ -1,0 +1,113 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #333333;
+    font-size: 20px;
+    color: rgb(214, 187, 14);
+}
+
+#branding {
+    display: flex;
+    align-items: center;
+    margin: 10px;
+    margin-left: 40px;
+}
+
+footer {
+    font-size: 0.85rem;
+    color: #888;
+    padding: 20px 10px;
+    margin: auto auto 15px auto;
+    background: #333;
+    width: 31%;
+    border-radius: 50px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #fffb00, #0000ff);
+}
+
+nav {
+    margin: 10px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    margin-right: 70px;
+}
+nav a {
+    text-decoration: none;
+    color: rgb(214, 187, 14);
+    font-size: 30px;
+    background: #444;
+    padding: 15px 30px;
+    border-radius: 50px;
+
+}
+nav a:hover {
+    text-decoration: underline;
+    background: #555;
+}
+
+#current {
+    background: #666;
+    padding: 20px 35px;
+    margin-right: -5px;
+    margin-left: -5px;
+}
+
+.item {
+    width: 22.5%;
+    height: 250px;
+    display: inline-block;
+    margin: 1%;
+    border-radius: 50px;
+}
+
+#gallery {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#box1 {
+    background: url("images/old-scania-winterland.png") no-repeat center;
+    background-size: cover;
+}
+#box2 {
+    background: url("images/scania-volvo-forest.jpg") no-repeat center;
+    background-size: cover;
+}
+#box3 {
+    background: #ccc no-repeat center;
+    background-size: cover;
+}   
+#box4 {
+    background: #ccc no-repeat center;
+    background-size: cover;
+}   
+#box5 {
+    background: #ccc no-repeat center;
+    background-size: cover;
+}
+#box6 {
+    background: #ccc no-repeat center;
+    background-size: cover;
+}
+#box7 {
+    background: #ccc no-repeat center;
+    background-size: cover;
+}
+#box8 {
+    background: #ccc no-repeat center;
+    background-size: cover;
+}

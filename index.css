@@ -52,9 +52,17 @@ nav a {
     font-size: 30px;
     background: #444;
     padding: 15px 30px;
-    border-radius: 30px;
+    border-radius: 50px;
 
 }
 nav a:hover {
     text-decoration: underline;
+    background: #555;
+}
+
+#current {
+    background: #666;
+    padding: 20px 35px;
+    margin-right: -5px;
+    margin-left: -5px;
 }
