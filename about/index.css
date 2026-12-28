@@ -55,6 +55,7 @@ nav a {
 nav a:hover {
     text-decoration: underline;
     background: #555;
+    color: rgb(214, 187, 14);
 }
 
 #current {
